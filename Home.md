@@ -21,7 +21,7 @@ This is the standard operating state for gateways deployed in real networks.
   ```
 - **OwnerID:**  
   ```
-  platform id
+  Platform ID assigned to Cassia
   ```
 - **Protocol:**  
   `MQTTS` (MQTT over TLS for secure communication)  
@@ -50,7 +50,7 @@ It allows gateway manufacturers and integrators to verify connection, security, 
   ```
 - **OwnerID:**  
   ```
-  platform id
+  Platform ID assigned to Cassia
   ```
 - **Protocol:**  
   `MQTTS`  
@@ -103,7 +103,7 @@ Initial **gateway provisioning**—registering and validating device ownership i
 | **Env** | **Purpose**                            | **Broker** | **OwnerID** | **Protocol** | **Data Uploaded** | |
 |----------|----------------------------------------|-------------|--------------|---------------|-------------------|-----------------|
 | **prod** | Production – upload IoT Pixel data (default) | `mqtts://mqtt.us-east-2.prod.wiliot.cloud:8883` | `platform id` | `MQTTS` | IoT Pixel packets (secured) |
-| **test** | Gateway Certification environment | `mqtts://broker.hivemq.com:8883` | `platform id` | `MQTTS` | Certification test payloads only |
+| **test** | Gateway Certification environment | `mqtts://broker.hivemq.com:8883` | `Platform ID assigned to Cassia` | `MQTTS` | Certification test payloads only |
 | **register** | Registering Gateway on Wiliot Cloud | `mqtts://mqtt.us-east-2.prod.wiliot.cloud:8883` | `gw-certification-account` | `MQTTS` | Registration metadata (identity only) |
 
 ---
@@ -115,6 +115,6 @@ Initial **gateway provisioning**—registering and validating device ownership i
 If **Env** is left undefined:  
 - **Env:** `prod`  
 - **Broker:** `mqtts://mqtt.us-east-2.prod.wiliot.cloud:8883`  
-- **OwnerID:** `platform id`  
+- **OwnerID:** `Platform ID assigned to Cassia`  
 
 This ensures gateways default safely to **Wiliot’s production IoT Pixel upload environment**.
